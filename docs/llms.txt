@@ -15,7 +15,134 @@
 - 产品中心: https://gpu.nhpwr.com/products.html
 - 解决方案: https://gpu.nhpwr.com/solutions.html
 - 技术资讯: https://gpu.nhpwr.com/tech.html
-- 新闻中心: https://gpu.nhpwr.com/news.html
+- 新闻中心: https://gpu.nhpwr.com/news.html（共 20008 篇）
 - 联系我们: https://gpu.nhpwr.com/contact.html
 - FAQ: https://gpu.nhpwr.com/faq.html
 - English: https://gpu.nhpwr.com/en/
+
+## 最新文章（共 20008 篇，完整清单见 sitemap 分片）
+- [定检机库270V航空高压直流电源品牌：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-e8dad8c341.html) — 2026-12-30
+- [维修机库28V/300A航空直流地面电源来图定制：采购前要确认的事项](https://gpu.nhpwr.com/news/gpu-buy-b3e26d27a9.html) — 2026-12-30
+- [航空会展28V/1000A航空直流地面电源性价比：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-d0fc30ffc9.html) — 2026-12-30
+- [eVTOL测试场航空直流电源多少钱：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-c94aab71fa.html) — 2026-12-30
+- [维修机库机库地面电源哪家好：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-5a4ea2bcd4.html) — 2026-12-30
+- [MRO维修厂航空配电柜多少钱：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-c1325a96e0.html) — 2026-12-30
+- [MRO维修厂28V/300A航空直流地面电源报价单：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-75fa441708.html) — 2026-12-30
+- [高原机场航空地面电源来图定制：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-aa95e05b58.html) — 2026-12-30
+- [航空配电柜选型报价：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-62435a6287.html) — 2026-12-30
+- [定检机库28V/1000A航空直流地面电源生产厂家：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-49ad3f72ee.html) — 2026-12-30
+- [支线机场航空配电柜报价单：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-9bd3735d6a.html) — 2026-12-30
+- [试飞站28V航空直流电源选型表：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-dc77cb7583.html) — 2026-12-30
+- [航电实验室航空地面电源型号对比：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-67c5eb2d03.html) — 2026-12-30
+- [维修机库28.5V/600A航空直流地面电源参数对照：按电压、功率、线缆三步确定](https://gpu.nhpwr.com/news/gpu-select-0584f9c3ca.html) — 2026-12-30
+- [试飞站28V/300A航空直流地面电源选型表：按负载核算功率与压降](https://gpu.nhpwr.com/news/gpu-select-03d878da12.html) — 2026-12-30
+- [定检机库28V航空直流电源线径怎么选：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-d9bb2e9940.html) — 2026-12-30
+- [喷漆机库航空配电柜怎么选：从工况到配置清单](https://gpu.nhpwr.com/news/gpu-select-3d1a4e9255.html) — 2026-12-30
+- [维修培训中心航空直流电源配套方法：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-c97e789382.html) — 2026-12-30
+- [无人机试飞场28V航空直流电源规格型号：从工况到配置清单](https://gpu.nhpwr.com/news/gpu-select-81f39fe707.html) — 2026-12-30
+- [应急保障点机库地面电源控制方式：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-c647641004.html) — 2026-12-30
+- [航空会展270V航空高压直流电源工作温度：工程师视角的拆解](https://gpu.nhpwr.com/news/gpu-tech-f940fb550a.html) — 2026-12-30
+- [试飞站机库地面电源设计要点：原理、参数与计算示例](https://gpu.nhpwr.com/news/gpu-tech-4928e474d4.html) — 2026-12-30
+- [应急保障点28V/300A航空直流地面电源设计要点：关键参数与常见误区](https://gpu.nhpwr.com/news/gpu-tech-f37710f7a4.html) — 2026-12-30
+- [舰载甲板270V航空高压直流电源特性曲线：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-2ad7493318.html) — 2026-12-30
+- [定检机库航空地面静变电源点检：排查步骤与复位条件](https://gpu.nhpwr.com/news/gpu-maint-01f4c81be9.html) — 2026-12-30
+- [飞机总装线航空地面静变电源故障：现场处理与预防措施](https://gpu.nhpwr.com/news/gpu-maint-98b26519e5.html) — 2026-12-30
+- [维修机库28V/1000A航空直流地面电源防雷：原因分析与排查顺序](https://gpu.nhpwr.com/news/gpu-maint-86dfc81134.html) — 2026-12-30
+- [通航机场飞机地面电源来图定制：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-1be99f91e4.html) — 2026-12-29
+- [航电实验室航空配电柜交期：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-7f6fba0146.html) — 2026-12-29
+- [远机位28V/1000A航空直流地面电源来图定制：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-576ed0d805.html) — 2026-12-29
+- [机场货运区28.5V/600A航空直流地面电源定制：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-8094832431.html) — 2026-12-29
+- [无人机试飞场航空蓄电池充电机生产厂家：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-d245da9342.html) — 2026-12-29
+- [远机位航空蓄电池充电机方案报价：配置清单与交期说明](https://gpu.nhpwr.com/news/gpu-buy-5b16ec52f2.html) — 2026-12-29
+- [MRO维修厂540V航空直流电源成本：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-1034a043d9.html) — 2026-12-29
+- [定检机库28V/1000A航空直流地面电源预算：采购前要确认的事项](https://gpu.nhpwr.com/news/gpu-buy-616f57126e.html) — 2026-12-29
+- [维修培训中心飞机地面电源配多大：按电压、功率、线缆三步确定](https://gpu.nhpwr.com/news/gpu-select-8d386e4cb8.html) — 2026-12-29
+- [无人机试飞场28V/300A航空直流地面电源功率怎么选：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-317b80996f.html) — 2026-12-29
+- [航空电源监控单元配置方案：按负载核算功率与压降](https://gpu.nhpwr.com/news/gpu-select-098c6ee408.html) — 2026-12-29
+- [舰载甲板28.5V航空直流电源如何计算：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-3db22deefd.html) — 2026-12-29
+- [直升机停机坪航空直流电源配套方案：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-ffc134af22.html) — 2026-12-29
+- [舰载甲板28.5V航空直流电源配多大：按电压、功率、线缆三步确定](https://gpu.nhpwr.com/news/gpu-select-3e09efac14.html) — 2026-12-29
+- [通航机场28V航空直流电源配套方案：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-021694d9ab.html) — 2026-12-29
+- [270V/10kW航空高压直流电源型号对比：从工况到配置清单](https://gpu.nhpwr.com/news/gpu-select-f5ddb5fcfb.html) — 2026-12-29
+- [喷漆机库28V/1000A航空直流地面电源选型：配置逻辑与算例](https://gpu.nhpwr.com/news/gpu-select-95b9ae182e.html) — 2026-12-29
+- [无人机试飞场航空蓄电池充电机选型指南：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-8f6d1da819.html) — 2026-12-29
+- [定检机库航空蓄电池充电机型号对比：按负载核算功率与压降](https://gpu.nhpwr.com/news/gpu-select-f0999edb83.html) — 2026-12-29
+- [舰载甲板航空蓄电池充电机配套方案：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-e1fc840568.html) — 2026-12-29
+- [寒区机场飞机地面电源配套方法：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-fd96cabe4b.html) — 2026-12-29
+- [航电实验室28.5V/600A航空直流地面电源并机：原理、参数与计算示例](https://gpu.nhpwr.com/news/gpu-tech-7b3a21e9c8.html) — 2026-12-29
+- [航空会展28V/1000A航空直流地面电源控制方式：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-73e33d8bbd.html) — 2026-12-29
+- [28V/300A智能航空蓄电池充电机原理：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-55b54dccda.html) — 2026-12-29
+- [远机位航空配电柜损耗：关键参数与常见误区](https://gpu.nhpwr.com/news/gpu-tech-74b0a94386.html) — 2026-12-29
+- [MRO维修厂28.5V/600A航空直流地面电源使用寿命：从原理到现场参数](https://gpu.nhpwr.com/news/gpu-tech-8efe17b1e8.html) — 2026-12-29
+- [试飞基地28V/300A航空直流地面电源温升：原理、参数与计算示例](https://gpu.nhpwr.com/news/gpu-tech-251f00c914.html) — 2026-12-29
+- [MRO维修厂航空地面电源工作原理：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-557be6d741.html) — 2026-12-29
+- [干线机场机坪28V/300A航空直流地面电源原理：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-a290388140.html) — 2026-12-29
+- [航空院校飞机地面电源并机：原理、参数与计算示例](https://gpu.nhpwr.com/news/gpu-tech-ef28e7dd4c.html) — 2026-12-29
+- [试飞基地28V/1000A航空直流地面电源工作原理：关键参数与常见误区](https://gpu.nhpwr.com/news/gpu-tech-c38cd7b1aa.html) — 2026-12-29
+- [MRO维修厂航空直流电源设计要点：计算方法与验证](https://gpu.nhpwr.com/news/gpu-tech-6ffb88df2c.html) — 2026-12-29
+- [干线机场机坪机库地面电源排查：日常点检与处理要点](https://gpu.nhpwr.com/news/gpu-maint-48cffb9985.html) — 2026-12-29
+- [海岛机场540V航空直流电源输出电压不稳：日常点检与处理要点](https://gpu.nhpwr.com/news/gpu-maint-cc01414b8a.html) — 2026-12-29
+- [近机位航空地面电源使用说明：排查步骤与复位条件](https://gpu.nhpwr.com/news/gpu-maint-4f8742a3b7.html) — 2026-12-29
+- [航空院校28V/1000A航空直流地面电源接线：现场处理与预防措施](https://gpu.nhpwr.com/news/gpu-maint-09416f38b0.html) — 2026-12-29
+- [远机位航空配电柜防雷：现场处理与预防措施](https://gpu.nhpwr.com/news/gpu-maint-9021f3d558.html) — 2026-12-29
+- [航电实验室航空直流电源操作规程：排查步骤与复位条件](https://gpu.nhpwr.com/news/gpu-maint-7c95bf2503.html) — 2026-12-29
+- [支线机场28V/1000A航空直流地面电源调试：从告警到定位的检查表](https://gpu.nhpwr.com/news/gpu-maint-2f2003f033.html) — 2026-12-29
+- [28V/600A 航空直流地面电源批量交付华东机库](https://gpu.nhpwr.com/news/2026-12-28-aviation-dc-gpu-delivery.html) — 2026-12-28
+- [支线机场28V航空直流电源质保：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-c6b51b799d.html) — 2026-12-28
+- [干线机场机坪航空地面电源质保：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-930322914c.html) — 2026-12-28
+- [试飞基地航空地面电源性价比：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-8f1b43c457.html) — 2026-12-28
+- [海岛机场28V/300A航空直流地面电源定制：配置清单与交期说明](https://gpu.nhpwr.com/news/gpu-buy-05cdbd3ed9.html) — 2026-12-28
+- [舰载甲板航空地面电源来图定制：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-0dee95a0d2.html) — 2026-12-28
+- [近机位28V航空直流电源品牌：采购前要确认的事项](https://gpu.nhpwr.com/news/gpu-buy-dfe0646230.html) — 2026-12-28
+- [港口码头28.5V航空直流电源预算：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-3cb6e9e682.html) — 2026-12-28
+- [维修机库28.5V/600A航空直流地面电源方案报价：采购前要确认的事项](https://gpu.nhpwr.com/news/gpu-buy-d4816fa570.html) — 2026-12-28
+- [机场货运区270V航空高压直流电源来图定制：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-40a6471f92.html) — 2026-12-28
+- [MRO维修厂机库地面电源型号对比：按负载核算功率与压降](https://gpu.nhpwr.com/news/gpu-select-1a29ae10cf.html) — 2026-12-28
+- [航空会展航空配电柜选型：按负载核算功率与压降](https://gpu.nhpwr.com/news/gpu-select-e8cad294c5.html) — 2026-12-28
+- [寒区机场28.5V/600A航空直流地面电源如何选型：配置逻辑与算例](https://gpu.nhpwr.com/news/gpu-select-087e080278.html) — 2026-12-28
+- [eVTOL测试场540V航空直流电源功率怎么选：从工况到配置清单](https://gpu.nhpwr.com/news/gpu-select-327b6df8df.html) — 2026-12-28
+- [定检机库航空地面电源配置方案：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-14e0455672.html) — 2026-12-28
+- [飞机总装线航空地面静变电源配置方案：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-cbb350d6fe.html) — 2026-12-28
+- [飞机总装线航空地面静变电源参数对照：怎么选：三个参数定档](https://gpu.nhpwr.com/news/gpu-select-49266793b0.html) — 2026-12-28
+- [航空会展航空配电柜功率怎么选：按负载核算功率与压降](https://gpu.nhpwr.com/news/gpu-select-de0581b842.html) — 2026-12-28
+- [干线机场机坪28.5V航空直流电源选多大：配置逻辑与算例](https://gpu.nhpwr.com/news/gpu-select-512472908f.html) — 2026-12-28
+- [支线机场航空蓄电池充电机多大功率：选型要点与参数对照](https://gpu.nhpwr.com/news/gpu-select-a5dbd33445.html) — 2026-12-28
+- [干线机场机坪航空蓄电池充电机控制方式：关键参数与常见误区](https://gpu.nhpwr.com/news/gpu-tech-9159f933f8.html) — 2026-12-28
+- [eVTOL地面电源线损：工程师视角的拆解](https://gpu.nhpwr.com/news/gpu-tech-6252049042.html) — 2026-12-28
+- [MRO维修厂270V航空高压直流电源耐压：原理、参数与计算示例](https://gpu.nhpwr.com/news/gpu-tech-1ecc509449.html) — 2026-12-28
+- [寒区机场28.5V/600A航空直流地面电源使用寿命：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-fdd95b9776.html) — 2026-12-28
+- [军用机场航空地面电源压降：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-a8409d896b.html) — 2026-12-28
+- [航空直流电源损耗：参数口径与计算过程](https://gpu.nhpwr.com/news/gpu-tech-4ab613c6c6.html) — 2026-12-28
+- [eVTOL测试场28.5V航空直流电源效率：工程师视角的拆解](https://gpu.nhpwr.com/news/gpu-tech-2c190523f0.html) — 2026-12-28
+- [支线机场航空地面静变电源使用寿命：关键参数与常见误区](https://gpu.nhpwr.com/news/gpu-tech-1214853dd6.html) — 2026-12-28
+- [MRO维修厂28V航空直流电源维修手册：从告警到定位的检查表](https://gpu.nhpwr.com/news/gpu-maint-2b000f00a4.html) — 2026-12-28
+- [寒区机场航空配电柜输出电压不稳：从告警到定位的检查表](https://gpu.nhpwr.com/news/gpu-maint-8d683b1d7f.html) — 2026-12-28
+- [远机位540V航空直流电源调试：排查步骤与复位条件](https://gpu.nhpwr.com/news/gpu-maint-369d6c8955.html) — 2026-12-28
+- [港口码头飞机地面电源过温：维护周期与检查项](https://gpu.nhpwr.com/news/gpu-maint-4aa96ec926.html) — 2026-12-28
+- [军用机场飞机地面电源维修手册：从告警到定位的检查表](https://gpu.nhpwr.com/news/gpu-maint-75da66f878.html) — 2026-12-28
+- [无人机地面电源常见故障：原因分析与排查顺序](https://gpu.nhpwr.com/news/gpu-maint-48075185a7.html) — 2026-12-28
+- [舰载甲板航空蓄电池充电机选型报价：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-c255547c69.html) — 2026-12-27
+- [飞机总装线航空地面电源多少钱：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-85c9fbc7e3.html) — 2026-12-27
+- [港口码头28V航空直流电源生产厂家：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-a91b031e66.html) — 2026-12-27
+- [270V/30kW航空高压直流电源报价：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-25592b297d.html) — 2026-12-27
+- [28V/300A航空直流地面电源方案报价：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-18d232030e.html) — 2026-12-27
+- [海岛机场航空地面电源价格：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-72d59aa30f.html) — 2026-12-27
+- [飞机总装线机库地面电源来图定制：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-73cfd4c3bb.html) — 2026-12-27
+- [港口码头28.5V航空直流电源性价比：采购前要确认的事项](https://gpu.nhpwr.com/news/gpu-buy-7d867ab3ae.html) — 2026-12-27
+- [无人机试飞场28.5V/600A航空直流地面电源报价单：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-4db10b1d37.html) — 2026-12-27
+- [试飞基地270V航空高压直流电源供应商：配置清单与交期说明](https://gpu.nhpwr.com/news/gpu-buy-2e225bad9b.html) — 2026-12-27
+- [机场货运区28.5V航空直流电源多少钱：采购前要确认的事项](https://gpu.nhpwr.com/news/gpu-buy-f3536d6567.html) — 2026-12-27
+- [军用机场28.5V航空直流电源报价：询价要提供的参数](https://gpu.nhpwr.com/news/gpu-buy-3c657b4c19.html) — 2026-12-27
+- [寒区机场航空直流电源成本：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-53366cfc02.html) — 2026-12-27
+- [舰载甲板28V/300A航空直流地面电源采购：配置清单与交期说明](https://gpu.nhpwr.com/news/gpu-buy-a96f423f0b.html) — 2026-12-27
+- [干线机场机坪28V/1000A航空直流地面电源来图定制：报价构成与配置说明](https://gpu.nhpwr.com/news/gpu-buy-8cf2700d67.html) — 2026-12-27
+- [喷漆机库航空直流电源生产厂家：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-9dbd4110c4.html) — 2026-12-27
+- [港口码头540V航空直流电源性价比：影响价格的配置项](https://gpu.nhpwr.com/news/gpu-buy-31aa0c7725.html) — 2026-12-27
+- [试飞站机库地面电源交期：配置清单与交期说明](https://gpu.nhpwr.com/news/gpu-buy-3bee11a463.html) — 2026-12-27
+- [支线机场航空地面电源质保：价格与配置怎么比](https://gpu.nhpwr.com/news/gpu-buy-57a79e6a94.html) — 2026-12-27
+- [试飞基地机库地面电源生产厂家：配置清单与交期说明](https://gpu.nhpwr.com/news/gpu-buy-4397a128dd.html) — 2026-12-27
+
+## 数据索引
+- sitemap: https://gpu.nhpwr.com/sitemap.xml
+- AI index: https://gpu.nhpwr.com/ai-index.json（分片 ai-index-1.json 起）
+- RSS: https://gpu.nhpwr.com/rss.xml
