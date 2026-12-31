@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://gpu.nhpwr.com/sitemap.xml
+Sitemap: https://gpu.nhpwr.com/en/sitemap.xml

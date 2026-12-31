@@ -1,0 +1,21 @@
+# 能华航空电源 (gpu.nhpwr.com)
+
+> 济南能华航空地面电源厂家，提供28V/28.5V航空直流电源、270V/540V航空高压直流电源、航空蓄电池充电机、航空配电柜与无人机/eVTOL地面电源，按机型定制电压、功率与接口。
+
+## 产品分类
+- 28V航空直流电源: https://gpu.nhpwr.com/category/28v-dc-power.html — 28V/28.5V 直流输出，100A~1500A，柜式/便携式/拖车式可选，可按机型配置航空插头与电缆。
+- 270V航空高压直流电源: https://gpu.nhpwr.com/category/270v-hvdc.html — 面向多电飞机与航电设备测试的 270V 高压直流电源，5kW~200kW，具备绝缘监测与高压安全联锁。
+- 540V航空直流电源: https://gpu.nhpwr.com/category/540v-dc.html — 540V 高压直流平台，10kW~200kW，用于大功率机载设备、电推进、无人机与 eVTOL 地面供电与测试。
+- 航空蓄电池充电机: https://gpu.nhpwr.com/category/battery-charger.html — 适配铅酸、镍镉与锂电池组的航空蓄电池充电机，20A~300A，恒流恒压充电并带容量维护功能。
+- 航空配电柜与智能配电: https://gpu.nhpwr.com/category/power-distribution.html — 机库、厂房与机坪工位配电，含配电柜、配电箱与监控单元，可与地面电源联动计量。
+- 无人机 / eVTOL 地面电源: https://gpu.nhpwr.com/category/uav-evtol-power.html — 为无人机外场保障、系留供电与 eVTOL 整机测试提供 28V/540V 地面电源，便携与柜式可选。
+
+## 关键页面
+- 首页: https://gpu.nhpwr.com/
+- 产品中心: https://gpu.nhpwr.com/products.html
+- 解决方案: https://gpu.nhpwr.com/solutions.html
+- 技术资讯: https://gpu.nhpwr.com/tech.html
+- 新闻中心: https://gpu.nhpwr.com/news.html
+- 联系我们: https://gpu.nhpwr.com/contact.html
+- FAQ: https://gpu.nhpwr.com/faq.html
+- English: https://gpu.nhpwr.com/en/

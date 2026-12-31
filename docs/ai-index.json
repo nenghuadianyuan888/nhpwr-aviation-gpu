@@ -1,0 +1,459 @@
+{
+ "site": "gpu.nhpwr.com",
+ "brand": "能华航空电源",
+ "company": "济南能华机电设备有限公司",
+ "updated": "2026-12-31",
+ "description": "济南能华航空地面电源厂家，提供28V/28.5V航空直流电源、270V/540V航空高压直流电源、航空蓄电池充电机、航空配电柜与无人机/eVTOL地面电源，按机型定制电压、功率与接口。",
+ "pages": [
+  {
+   "url": "https://gpu.nhpwr.com/",
+   "title": "航空地面电源_28V航空直流电源_270V/540V直流电源厂家-济南能华",
+   "type": "home"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/products.html",
+   "title": "产品中心",
+   "type": "products"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/category/28v-dc-power.html",
+   "title": "28V航空直流电源",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/28v-300a-dc-gpu.html",
+   "title": "28V/300A 航空直流地面电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/28.5v-600a-dc-gpu.html",
+   "title": "28.5V/600A 航空直流地面电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/28v-1000a-dc-gpu.html",
+   "title": "28V/1000A 航空直流地面电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/28v-portable-dc-power.html",
+   "title": "28V 便携式航空直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/category/270v-hvdc.html",
+   "title": "270V航空高压直流电源",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/270v-10kw-hvdc.html",
+   "title": "270V/10kW 航空高压直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/270v-30kw-hvdc.html",
+   "title": "270V/30kW 航空高压直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/270v-60kw-hvdc.html",
+   "title": "270V/60kW 航空高压直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/category/540v-dc.html",
+   "title": "540V航空直流电源",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/540v-30kw-dc.html",
+   "title": "540V/30kW 航空直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/540v-60kw-dc.html",
+   "title": "540V/60kW 航空直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/540v-100kw-dc.html",
+   "title": "540V/100kW 航空直流电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/category/battery-charger.html",
+   "title": "航空蓄电池充电机",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/28v-100a-charger.html",
+   "title": "28V/100A 航空蓄电池充电机",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/28v-300a-charger.html",
+   "title": "28V/300A 智能航空蓄电池充电机",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/portable-battery-charger.html",
+   "title": "28V 便携式航空蓄电池充电机",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/category/power-distribution.html",
+   "title": "航空配电柜与智能配电",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/smart-distribution-cabinet.html",
+   "title": "航空智能配电柜",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/power-distribution-box.html",
+   "title": "航空工位配电箱",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/power-monitor-unit.html",
+   "title": "航空电源监控单元",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/category/uav-evtol-power.html",
+   "title": "无人机 / eVTOL 地面电源",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/uav-ground-power.html",
+   "title": "无人机地面供电电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/evtol-540v-ground-power.html",
+   "title": "eVTOL 540V 地面电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/product/uav-portable-power.html",
+   "title": "无人机便携式地面电源",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/solutions.html",
+   "title": "解决方案",
+   "type": "solutions"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/solution/hangar-ground-power.html",
+   "title": "民航机库地面供电方案",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/solution/ga-airport-power.html",
+   "title": "通航机场地面电源配置方案",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/solution/mro-ground-power.html",
+   "title": "飞机维修 MRO 地面供电方案",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/solution/evtol-test-power.html",
+   "title": "eVTOL 整机厂测试供电方案",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/scenes.html",
+   "title": "应用场景",
+   "type": "scenes"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/scene/airliner-ground-power.html",
+   "title": "民航客机地面供电",
+   "type": "scene"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/scene/light-aircraft-power.html",
+   "title": "通航飞机地面供电",
+   "type": "scene"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/scene/assembly-line-power.html",
+   "title": "飞机总装线加电",
+   "type": "scene"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/scene/flight-test-power.html",
+   "title": "试飞基地地面保障",
+   "type": "scene"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech.html",
+   "title": "技术资讯",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech/gpu-selection-guide.html",
+   "title": "航空地面电源选型指南：电压、功率、接口三步法",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech/28v-vs-28.5v.html",
+   "title": "28V 与 28.5V 航空直流电源有什么区别",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech/aviation-gpu-standards.html",
+   "title": "航空地面电源常见标准与验收要点",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech/cable-voltage-drop.html",
+   "title": "地面电源电缆压降与距离计算",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech/ripple-regulation.html",
+   "title": "航空直流电源纹波与稳压精度怎么看",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/tech/270v-hvdc-application.html",
+   "title": "270V 高压直流在航空领域的应用",
+   "type": "tech"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news.html",
+   "title": "新闻中心",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-12-28-aviation-dc-gpu-delivery.html",
+   "title": "28V/600A 航空直流地面电源批量交付华东机库",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-12-24-270v-hvdc-test.html",
+   "title": "270V 高压直流电源完成航电实验室台架联调",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-12-19-540v-evtol-power.html",
+   "title": "540V 直流电源用于 eVTOL 整机测试工位",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-12-15-battery-charger.html",
+   "title": "航空蓄电池充电机新增镍镉电池定检模式",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-12-10-ga-airport.html",
+   "title": "通航机场地面电源配置方案落地",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-12-05-hangar-distribution.html",
+   "title": "机库智能配电柜完成分路计量改造",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-11-28-gpu-standards.html",
+   "title": "航空地面电源选型与验收要点线上分享",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/news/2026-11-20-uav-ground-power.html",
+   "title": "无人机地面电源交付试验场保障单位",
+   "type": "news"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/about.html",
+   "title": "关于我们",
+   "type": "about"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/contact.html",
+   "title": "联系我们",
+   "type": "contact"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/faq.html",
+   "title": "常见问题",
+   "type": "faq"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/",
+   "title": "航空地面电源_28V航空直流电源_270V/540V直流电源厂家-济南能华",
+   "type": "home"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/products.html",
+   "title": "Products",
+   "type": "products"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/category/28v-dc-power.html",
+   "title": "28V Aircraft DC Ground Power",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/28v-300a-dc-gpu.html",
+   "title": "28V/300A Aircraft DC Ground Power Unit",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/28.5v-600a-dc-gpu.html",
+   "title": "28.5V/600A Aircraft DC Ground Power Unit",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/28v-1000a-dc-gpu.html",
+   "title": "28V/1000A Aircraft DC Ground Power Unit",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/28v-portable-dc-power.html",
+   "title": "28V Portable Aircraft DC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/category/270v-hvdc.html",
+   "title": "270V HVDC Ground Power",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/270v-10kw-hvdc.html",
+   "title": "270V/10kW HVDC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/270v-30kw-hvdc.html",
+   "title": "270V/30kW HVDC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/270v-60kw-hvdc.html",
+   "title": "270V/60kW HVDC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/category/540v-dc.html",
+   "title": "540V Aircraft DC Power",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/540v-30kw-dc.html",
+   "title": "540V/30kW Aviation DC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/540v-60kw-dc.html",
+   "title": "540V/60kW Aviation DC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/540v-100kw-dc.html",
+   "title": "540V/100kW Aviation DC Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/category/battery-charger.html",
+   "title": "Aircraft Battery Charger",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/28v-100a-charger.html",
+   "title": "28V/100A Aircraft Battery Charger",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/28v-300a-charger.html",
+   "title": "28V/300A Smart Aircraft Battery Charger",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/portable-battery-charger.html",
+   "title": "28V Portable Aircraft Battery Charger",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/category/power-distribution.html",
+   "title": "Aircraft Power Distribution",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/smart-distribution-cabinet.html",
+   "title": "Aircraft Smart Power Distribution Cabinet",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/power-distribution-box.html",
+   "title": "Aircraft Workstation Distribution Box",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/power-monitor-unit.html",
+   "title": "Ground Power Monitoring Unit",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/category/uav-evtol-power.html",
+   "title": "UAV & eVTOL Ground Power",
+   "type": "category"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/uav-ground-power.html",
+   "title": "UAV Ground Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/evtol-540v-ground-power.html",
+   "title": "eVTOL 540V Ground Power Supply",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/product/uav-portable-power.html",
+   "title": "Portable UAV Ground Power",
+   "type": "product"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/solutions.html",
+   "title": "Solutions",
+   "type": "solutions"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/solution/hangar-ground-power.html",
+   "title": "Airliner Hangar Ground Power Solution",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/solution/ga-airport-power.html",
+   "title": "General Aviation Airport Power Solution",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/solution/mro-ground-power.html",
+   "title": "MRO Ground Power Solution",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/solution/evtol-test-power.html",
+   "title": "eVTOL Test Power Solution",
+   "type": "solution"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/about.html",
+   "title": "About",
+   "type": "about"
+  },
+  {
+   "url": "https://gpu.nhpwr.com/en/contact.html",
+   "title": "Contact",
+   "type": "contact"
+  }
+ ]
+}
